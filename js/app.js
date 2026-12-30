@@ -1,8 +1,4 @@
 (() => {
-  const config = window.MATTBEAR_PORTAL_CONFIG || {};
-  const discordLink = document.querySelector('#discord-link');
-  const discordStatus = document.querySelector('#discord-status');
-  const mobileDiscord = document.querySelector('#mobile-discord');
   const mobileSearch = document.querySelector('#mobile-search');
   const search = document.querySelector('#link-search');
   const rows = [...document.querySelectorAll('#link-list .trail-row')];
@@ -26,34 +22,6 @@
     'Combine music, a local place, and one ridiculous interaction.'
   ];
 
-  const openDiscord = () => {
-    if (config.discordInvite) {
-      window.location.assign(config.discordInvite);
-      return;
-    }
-
-    discordLink?.scrollIntoView({ behavior: 'smooth', block: 'center' });
-    discordLink?.focus({ preventScroll: true });
-    if (discordStatus) discordStatus.textContent = 'Add the invite URL in js/config.js';
-  };
-
-  if (discordLink) {
-    if (config.discordInvite) {
-      discordLink.href = config.discordInvite;
-      discordLink.removeAttribute('aria-disabled');
-      if (discordStatus) discordStatus.textContent = config.discordDescription || 'Join the MATTBEAR community';
-      const label = discordLink.querySelector('strong');
-      if (label) label.textContent = config.discordLabel || 'Come on in';
-    } else {
-      discordLink.setAttribute('aria-disabled', 'true');
-      discordLink.addEventListener('click', event => {
-        event.preventDefault();
-        openDiscord();
-      });
-    }
-  }
-
-  mobileDiscord?.addEventListener('click', openDiscord);
   mobileSearch?.addEventListener('click', () => {
     search?.scrollIntoView({ block: 'center' });
     search?.focus({ preventScroll: true });
@@ -66,9 +34,8 @@
     rows.forEach(row => {
       const haystack = `${row.textContent} ${row.dataset.search || ''}`.toLowerCase();
       const categories = (row.dataset.category || '').split(/\s+/);
-      const isMainNetwork = (row.dataset.search || '').includes('main mattbear');
       const matchesText = !query || haystack.includes(query);
-      const matchesCategory = activeFilter === 'all' || categories.includes(activeFilter) || isMainNetwork;
+      const matchesCategory = activeFilter === 'all' || categories.includes(activeFilter);
       const matches = matchesText && matchesCategory;
 
       row.hidden = !matches;

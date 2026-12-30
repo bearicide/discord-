@@ -15,17 +15,7 @@ A bright, mobile-first front door for the MATTBEAR Discord and HiberNation netwo
 
 ## Discord invite
 
-Set the current invite in `js/config.js`:
-
-```js
-window.MATTBEAR_PORTAL_CONFIG = {
-  discordInvite: "https://discord.gg/YOUR-CODE",
-  discordLabel: "Come on in",
-  discordDescription: "Join the MATTBEAR community"
-};
-```
-
-Until an invite is configured, the Discord action remains visibly disabled instead of opening a broken link.
+The main and mobile Join Discord links in `index.html` work without JavaScript. Update both links and the legacy value in `js/config.js` together when the invite changes.
 
 ## GitHub Pages
 

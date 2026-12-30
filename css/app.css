@@ -138,3 +138,16 @@ footer p{margin:0;text-align:right}
 @media(prefers-reduced-motion:reduce){
   html{scroll-behavior:auto}.big-button,.trail-row,.spark-button{transition:none}
 }
+
+.join-button{background:var(--purple-dark)}
+.join-button small{opacity:1}
+@media(max-width:380px){
+  .topbar{gap:6px;padding:10px}
+  .topbar-actions,.brand{gap:6px}
+  .brand strong{font-size:.9rem}
+  .main-link{padding:0 10px}
+  .main-link img{display:none!important}
+  h1{font-size:17vw}
+  .big-button{gap:9px;padding:12px}
+}
+@media(max-width:779px){footer a+a{margin-top:16px}}

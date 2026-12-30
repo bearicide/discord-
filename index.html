@@ -12,12 +12,13 @@
   <meta property="og:description" content="Come build cool stuff with us. Music, games, experiments, and community projects.">
   <meta property="og:type" content="website">
   <meta property="og:url" content="https://bearicide.github.io/discord-/">
+  <meta property="og:image" content="https://bearicide.github.io/bear-cave/assets/bear-cave-neon.webp">
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
   <link href="https://fonts.googleapis.com/css2?family=Atkinson+Hyperlegible:wght@400;700&family=Fredoka:wght@500;600;700&display=swap" rel="stylesheet">
   <link rel="stylesheet" href="css/tokens.css">
   <link rel="stylesheet" href="css/components.css">
-  <link rel="stylesheet" href="css/app.css">
+  <link rel="stylesheet" href="css/app.css?v=3">
   <script type="application/ld+json">{"@context":"https://schema.org","@type":"WebSite","name":"MATTBEAR Discord Den","url":"https://bearicide.github.io/discord-/"}</script>
 </head>
 <body>
@@ -32,7 +33,7 @@
       <span><strong>MATTBEAR</strong><small>DISCORD DEN</small></span>
     </a>
     <div class="topbar-actions">
-      <button class="light-switch" id="light-switch" type="button" aria-pressed="false">
+      <button class="light-switch" id="light-switch" aria-label="Change the lights" type="button" aria-pressed="false">
         <span aria-hidden="true">✦</span><span>Change the lights</span>
       </button>
       <a class="main-link" href="https://bearicide.github.io/">
@@ -45,12 +46,12 @@
     <section class="hero" id="top" aria-labelledby="hero-heading">
       <p class="kicker">HIBERNATION IS OPEN</p>
       <h1 id="hero-heading">You found<br><span>the den.</span></h1>
-      <p class="hero-copy">Music toys, odd little games, community projects, experiments, and people who would rather make something than just talk about making it.</p>
+      <p class="hero-copy">Share a track, talk games and livestreams, or bring a project you’re working on. This is the Discord for the people behind Bear Cave and MATTBEARCADE.</p>
 
       <div class="hero-actions">
-        <a class="big-button join-button" id="discord-link" href="#" aria-describedby="discord-status">
+        <a class="big-button join-button" id="discord-link" href="https://discord.gg/xcX5knzmZA" aria-describedby="discord-status">
           <img class="icon icon-medium" src="icons/community/messages.svg" alt="">
-          <span><strong>COME ON IN</strong><small id="discord-status">Discord invite needs configuration</small></span>
+          <span><strong>Join Discord</strong><small id="discord-status">Open the invite in Discord</small></span>
           <img class="icon icon-small" src="icons/navigation/forward.svg" alt="">
         </a>
         <a class="big-button main-button" href="https://bearicide.github.io/">
@@ -129,6 +130,14 @@
           <span class="trail-tag">TOOLS</span>
           <img class="icon icon-small trail-arrow" src="icons/navigation/forward.svg" alt="">
         </a>
+
+        <a class="trail-row" href="https://bearicide.github.io/MATTBEARCADE/" data-category="games" data-search="arcade games mattbearcade">
+          <span class="trail-number">06</span>
+          <img class="icon icon-medium" src="icons/navigation/compass.svg" alt="">
+          <span class="trail-copy"><strong>MATTBEARCADE</strong><small>Pick a browser game and start playing.</small></span>
+          <span class="trail-tag">GAMES</span>
+          <img class="icon icon-small trail-arrow" src="icons/navigation/external-link.svg" alt="">
+        </a>
       </div>
       <p class="empty-state" id="empty-state" hidden>Nothing on that trail yet. Try another one.</p>
     </section>
@@ -137,7 +146,7 @@
       <div>
         <p class="kicker">IDEA BOX</p>
         <h2 id="spark-heading">Bring one strange idea.</h2>
-        <p id="spark-text">Make something useful that looks like it should not exist.</p>
+        <p id="spark-text" aria-live="polite">Make something useful that looks like it should not exist.</p>
       </div>
       <button class="spark-button" id="spark-button" type="button">
         <span aria-hidden="true">⚡</span> GIVE ME A SPARK
@@ -157,17 +166,16 @@
 
   <footer>
     <a href="https://bearicide.github.io/"><span aria-hidden="true">🐻</span> Back to MATTBEAR MAIN</a>
-    <p>Nothing is scheduled. The goal is evolution.</p>
+    <a href="https://github.com/bearicide/discord-">Discord Den on GitHub</a>
   </footer>
 
   <nav class="mobile-nav" aria-label="Primary">
     <a href="https://bearicide.github.io/"><img class="icon" src="icons/navigation/home.svg" alt=""><span>Main</span></a>
     <a href="#trail-heading"><img class="icon" src="icons/navigation/compass.svg" alt=""><span>Explore</span></a>
-    <button type="button" id="mobile-discord"><img class="icon" src="icons/community/messages.svg" alt=""><span>Discord</span></button>
+    <a id="mobile-discord" href="https://discord.gg/xcX5knzmZA"><img class="icon" src="icons/community/messages.svg" alt=""><span>Discord</span></a>
     <button type="button" id="mobile-search"><img class="icon" src="icons/navigation/search.svg" alt=""><span>Search</span></button>
   </nav>
 
-  <script src="js/config.js"></script>
-  <script src="js/app.js"></script>
+  <script src="js/app.js?v=3"></script>
 </body>
 </html>
